@@ -1,15 +1,13 @@
 # GEPIA2 figures (TCGA expression and Kaplan-Meier)
 
-These figures are produced on the GEPIA2 web server (http://gepia2.cancer-pku.cn), not by the R scripts.
-Add the exported files here and fill in the settings actually used.
+These figures were produced on the GEPIA2 web server (http://gepia2.cancer-pku.cn), not by the R scripts.
 
 | Setting | TCGA expression | Survival (KM) |
 |---|---|---|
-| Genes | to fill | to fill |
-| Datasets (e.g. COAD, READ, LUAD, LUSC) | to fill | to fill |
-| Thresholds / cutoff | \|log2FC\|: to fill; p-value: to fill | group cutoff: to fill |
-| Matched normals | to fill | n/a |
-| Endpoint (OS / DFS) | n/a | to fill |
-| Access date | to fill | to fill |
-
-Suggested file names: `boxplot_<GENE>_<DATASET>.pdf`, `KM_<OS|DFS>_<GENE>_<DATASET>.pdf`.
+| Genes | ASAH1, GRAP2, MBNL1, TUBB1, TMSB10, RPS20, RPS11, RPL35 | ASAH1, GRAP2, MBNL1, TUBB1, TMSB10, RPS20, RPS11, RPL35 |
+| Datasets | to fill | to fill |
+| Thresholds / cutoff | \|log2FC\| cutoff: 1; p-value cutoff: 0.05 | Median (cutoff-high 50%, cutoff-low 50%) |
+| Statistics | n/a | Hazard ratio with 95% CI |
+| Matched normals | TCGA normal + GTEx | n/a |
+| Endpoint | n/a | Overall survival (OS) |
+| Access date | 13 November 2026 | 13 November 2026 |
