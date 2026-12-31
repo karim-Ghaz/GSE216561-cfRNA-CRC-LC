@@ -2,7 +2,7 @@
 
 In silico re-analysis of plasma and extracellular vesicle (EV) RNA profiles, looking for candidate links to platelet biology.
 
-**Authors:** Zineb Ourradi et al.
+**Authors:** Zineb Ourradi, Karim Ghazouani et al.
 
 ## Repository layout
 
