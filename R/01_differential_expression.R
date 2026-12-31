@@ -3,7 +3,7 @@
 # Integrative In Silico Analysis of Plasma and EV Transcriptomes
 # CRC and Lung Cancer — Candidate Links to Platelet Biology
 #
-# Author  : [Zineb Ourradi et al.]
+# Author  : [Zineb Ourradi, Karim Ghazouani et al.]
 # Script  : GSE216561_analysis_robust.R
 # Version : 2.0 (statistically corrected)
 # Date    : October 2026
